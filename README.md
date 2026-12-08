@@ -54,7 +54,7 @@ Construo e opero sistemas **em produção**, do desenho da arquitetura à opera�
 - [**cruzar-termos**](https://github.com/jorgecarneirojr/cruzar-termos) — cruzamento de termos com Elasticsearch Percolator, claim atômico multi-worker e bulk MySQL/RDS.
 - [**iclipping-api-es**](https://github.com/jorgecarneirojr/iclipping-api-es) — APIs de clipping (34 endpoints) com MySQL como fonte da verdade e **CDC (Debezium + Kafka)** → Elasticsearch.
 - [**central-logs**](https://github.com/jorgecarneirojr/central-logs) — API de logs centralizados (FastAPI + PostgreSQL + Elasticsearch + Kibana/Logstash).
-- [**ufabc-geoprocessamento**](https://github.com/jorgecarneirojr/ufabc-geoprocessamento) — análise geoespacial com dados públicos: loteamentos × áreas de risco em Jacareí (SP) com Python/GeoPandas, análise de sensibilidade e relatório reprodutível.
+- [**geoprocessamento-jacarei-risco**](https://github.com/jorgecarneirojr/geoprocessamento-jacarei-risco) — estudo de caso de **GIS aplicado a política pública**: loteamentos × áreas de risco em Jacareí (SP) com Python/GeoPandas/QGIS, 204 loteamentos e 83 mil lotes analisados, mapa interativo, análise de sensibilidade e relatório reprodutível.
 
 **Mídia & IA**
 - [**clipping-tv**](https://github.com/jorgecarneirojr/clipping-tv) — pipeline de clipping de TV: DVBViewer + Whisper + LLM + FFmpeg, com painel Flask.
@@ -68,6 +68,14 @@ Construo e opero sistemas **em produção**, do desenho da arquitetura à opera�
 - [**App-de-entrega**](https://github.com/jorgecarneirojr/App-de-entrega) — plataforma de delivery (Next.js, FastAPI, PostgreSQL, Leaflet/OSRM, Docker e acessibilidade).
 - [**evolution-api**](https://github.com/jorgecarneirojr/evolution-api) — stack da Evolution API em produção na Oracle Cloud: Docker Compose, PostgreSQL, Redis e manager.
 - [**dashboard-logs**](https://github.com/jorgecarneirojr/dashboard-logs) — painel de logs e KPIs em Next.js, integrado à Central de Logs (Elasticsearch/Kibana).
+
+## Geoprocessamento
+
+Além do backend/dados, aplico engenharia a **GIS e análise espacial** — base da especialização em andamento na UFABC:
+
+- **[geoprocessamento-jacarei-risco](https://github.com/jorgecarneirojr/geoprocessamento-jacarei-risco)** — triagem territorial de loteamentos em áreas de risco (escorregamento/inundação) com **GeoPandas, Shapely, Folium e QGIS via Python**; interseção espacial, reprojeção de CRS, mapa interativo e relatório. Case de política pública (piloto para o MPSP no Vale do Paraíba).
+- **Cartografia & MDE** — geração de mapas com a API Python do QGIS (simbologia Jenks, layouts), mosaico de elevação (Terrarium/AWS) e altitude média por município com NumPy/PIL.
+- **Stack geo:** GeoPandas · Shapely · PyProj · Fiona · Folium · Matplotlib · QGIS (Python) · GeoPackage/Shapefile · CRS (SIRGAS 2000 / UTM 23S).
 
 ## Stack
 
@@ -87,6 +95,8 @@ Construo e opero sistemas **em produção**, do desenho da arquitetura à opera�
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?logo=geopandas&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?logo=qgis&logoColor=white)
 
 ## Experiência
 
